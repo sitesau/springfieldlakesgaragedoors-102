@@ -1,0 +1,19 @@
+{
+  "wheel_id": 155,
+  "structure": "umbrella",
+  "slug": "springfieldlakesgaragedoors-102",
+  "project": "garage-door-repairs-springfield-costs-f9b009e7d3821396f2556c",
+  "parent_t1_ref": "springfieldlakesgaragedoors-150",
+  "node_role": "feeder",
+  "money_target": "springfieldlakesgaragedoors.com.au",
+  "primary_kw": "garage door repairs springfield costs",
+  "intended_url": "https://garage-door-repairs-springfield-costs-f9b009e7d3821396f2556c.surge.sh/",
+  "writeback_nonce": "ef79e3967e6a8e45",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/springfieldlakesgaragedoors-150/",
+      "anchor": "garage door repairs springfield",
+      "rel": "follow"
+    }
+  ]
+}
