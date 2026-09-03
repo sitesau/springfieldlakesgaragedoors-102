@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://garage-door-repairs-springfield-costs-f9b009e7d3821396f2556c.surge.sh/sitemap.xml
+Sitemap: http://garage-door-repairs-springfield-costs-f9b009e7d3821396f2556c.s3-website-ap-southeast-2.amazonaws.com/sitemap.xml
